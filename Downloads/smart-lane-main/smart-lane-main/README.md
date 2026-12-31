@@ -108,6 +108,10 @@ A lane released for a new ambulance always gets 60 seconds.
 | `npm run build` | Creates a production build in `dist` |
 | `npm run preview` | Shows the production build locally |
 
+## Deployment
+
+Every push to `main` builds the app and publishes it to GitHub Pages, using `.github/workflows/deploy.yml` at the root of the repository. In the repository settings, **Pages > Source** must be set to **GitHub Actions**. If the repository is renamed, change `base` in `vite.config.js` to the new name.
+
 ## Known limits
 
 - In heavy jams, small and distant vehicles are missed, so the count is too low.
